@@ -2,3 +2,5 @@ root = true
 
 [*.cs]
 dotnet_diagnostic.RCS1021.severity = warning
+dotnet_diagnostic.IDE0053.severity = warning
+csharp_style_expression_bodied_lambdas = true
