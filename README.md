@@ -1,0 +1,1 @@
+# demo-roslynator-rcs1021-bug
