@@ -1,0 +1,4 @@
+root = true
+
+[*.cs]
+dotnet_diagnostic.RCS1021.severity = warning
